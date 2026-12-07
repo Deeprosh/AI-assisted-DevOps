@@ -20,27 +20,4 @@
 *AI to improve bash/python scirpting*  
 *AI Assisted log analysis and troubleshooting*   
 
-## `Day-5`  
-*Observability-AI powered monitoring with prometheus, grafana and New relic*  
-*AI for log pattern recognition and anamoly detection*    
 
-## `Day-6`  
-*AIOps*   
-*AI powered incident detection and auto remediation*  
-*Using AI for predictive maintenance and anamoly detection*  
- 
-## `Day-7`  
-*AI-powered automation in Jenkins, github actions and gitlabs CI/CD*  
-*AI assisted YAML validation and error handling*  
- 
-## `Day-8` 
-*AI-agents*  
-*AI-powered self-healing infrastructure*  
-
- ## `Day-9`  
- *AI for security and FinOps*  
- *AI powered cloud cost optimization*  
- *AI generated compliance reports*  
-
- ## `Day-10`  
- *Capstone project*
